@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Fiction Club</title>
+
+<style>
+/* Gradient background */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, red, orange, yellow);
+  font-family: Arial, sans-serif;
+  color: white;
+  padding: 40px 60px;
+}
+
+/* Logo with shadow */
+.logo {
+  display: block;
+  max-width: 380px;
+  height: auto;
+  margin: 0 auto 20px auto;
+  box-shadow: 4px 4px 15px rgba(101, 0, 0, 0.6);
+  border-radius: 40px;
+}
+
+/* Divider */
+hr {
+  border: 1.5px solid rgb(255, 0, 0);
+  margin: 30px 0;
+}
+
+/* Texts */
+h1, h2, p, ul {
+  text-align: left;
+  text-shadow: 2px 2px 10px rgba(101, 0, 0, 0.4);
+}
+
+/* Titles */
+h1 {
+  font-size: 50px;
+  margin-bottom: 40px;
+}
+
+h2 {
+  font-size: 30px;
+  margin-top: 40px;
+}
+
+/* List */
+ul {
+  list-style-position: inside;
+  font-size: 20px;
+  padding-left: 20px;
+}
+
+/* Paragraphs */
+p {
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+/* Form */
+.form-row {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+/* Inputs with colored borders */
+input[type="text"] {
+  padding: 20px;
+  font-size: 16px;
+  flex: 1;
+  border-radius: 8px;
+  border: 3px solid red; /* default border */
+}
+
+/* Effect when clicking inside */
+input[type="text"]:focus {
+  outline: none;
+  border: 3px solid white;
+}
+
+/* Submit button */
+button[type="submit"] {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: rgba(255, 0, 0, 0.8);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+button[type="submit"]:hover {
+  background-color: rgb(255, 0, 0);
+}
+
+/* Rating section */
+.rating-section {
+margin-top: 60px;
+text-align: center;
+}
+
+.stars {
+font-size: 40px;
+cursor: pointer;
+}
+
+.stars span {
+color: white;
+transition: 0.2s;
+}
+
+.stars span:hover {
+color: gold;
+}
+
+</style>
+</head>
+
+<body>
+
+<img src="C:\Users\DaSilvaAlencar.C22\Downloads\FTC LOGO.png" alt="The Fiction Club Logo" class="logo">
+
+<br>
+
+<h1>Tell us about your favourite books</h1>
+
+<section>
+  <form>
+    <div class="form-row">
+      <input type="text" placeholder="Your Name" required />
+      <input type="text" placeholder="Your favourite book" required />
+      <input type="text" placeholder="Why it is your favourite book?" required />
+    </div>
+    <button type="submit">Submit ✉</button>
+  </form>
+</section>
+
+<hr>
+
+<p>Books are a great way to learn, imagine, and explore new stories.</p>
+
+<h2>Here are some interesting books to read:</h2>
+
+<ul>
+  <li>The Summer I Turned Pretty</li>
+  <li>Strange Case of Dr Jekyll and Mr Hyde</li>
+  <li>Harry Potter</li>
+</ul>
+
+<p>Read more books and discover new worlds through The Fiction Club website!</p>
+
+<div class="rating-section">
+
+<h2>Rate Our Website</h2>
+
+<div class="stars">
+<span onclick="rate(1)">★</span>
+<span onclick="rate(2)">★</span>
+<span onclick="rate(3)">★</span>
+<span onclick="rate(4)">★</span>
+<span onclick="rate(5)">★</span>
+</div>
+
+<p id="rating-result"></p>
+
+</div>
+
+<script>
+
+function rate(stars) {
+document.getElementById("rating-result").innerText =
+"You rated this website " + stars + " out of 5 stars ⭐";
+}
+
+</script>
+
+</body>
+</html>
